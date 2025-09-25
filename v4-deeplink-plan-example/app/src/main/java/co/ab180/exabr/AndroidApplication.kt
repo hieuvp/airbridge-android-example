@@ -16,7 +16,7 @@ class AndroidApplication : Application() {
     }
 
     private fun initAirbridge() {
-        val option = AirbridgeOptionBuilder("exabr", "c3b61a44d8f74811b2f63857cfcd3a7f")
+        val option = AirbridgeOptionBuilder("hieu", "15770a6d70474f64b0d9cb5908427c1d")
             // Check in LogCat (Default log level is AirbridgeLogLevel.WARNING)
             .setLogLevel(AirbridgeLogLevel.DEBUG)
             .build()

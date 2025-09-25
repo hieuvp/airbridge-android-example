@@ -1,2 +1,2 @@
-rootProject.name = "v4-exabr"
+rootProject.name = "airbridge-android-v4-deeplink-plan-example"
 include ':app'

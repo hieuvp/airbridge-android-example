@@ -58,12 +58,6 @@ class MainActivity : AppCompatActivity() {
 
             showToast(getString(R.string.button_track_event))
         }
-
-        // Track Event From Web
-        binding.btnHybridTrackEvent.setOnClickListener {
-            val intent = WebviewActivity.newIntent(this)
-            startActivity(intent)
-        }
     }
 
     override fun onResume() {
